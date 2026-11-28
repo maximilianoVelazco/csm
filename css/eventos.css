@@ -14,8 +14,29 @@
 /* CONTENEDOR DEL CALENDARIO */
 
 .calendario-contenedor {
-    /* border: 2px solid var(--color-negro); */
+    border: 2px solid var(--color-negro);
     margin-bottom: 65px;
+}
+
+.calendario-cabecera {
+    background: var(--color-negro);
+    color: white;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.calendario-cabecera h2 {
+    font-family: var(--fuente-titulos);
+    font-size: 20px;
+}
+
+.calendario-cabecera p {
+    font-size: 10px;
+    font-weight: 800;
+    color: #cccccc;
 }
 
 /* NAVEGACIÓN MENSUAL */
@@ -30,6 +51,7 @@
 }
 
 .calendario-navegacion h3 {
+    font-family: var(--fuente-titulos);
     font-size: 21px;
     text-align: center;
     text-transform: uppercase;
@@ -59,31 +81,30 @@
 }
 
 .dia-semana {
+    background: #eeeeee;
     padding: 14px 5px;
     text-align: center;
-    font-size: 18px;
-    font-weight: 600;
-    border: 1px solid var(--color-azul);
+    font-size: 11px;
+    font-weight: 800;
+    border-bottom: 2px solid var(--color-negro);
 }
 
 .dia-calendario {
     min-height: 105px;
     padding: 10px;
-    border-right: 1px solid var(--color-azul);
-    border-bottom: 1px solid var(--color-azul);
-    color: var(--color-azul);
-    font-size: 18px;
-    font-weight: 600;
-    /* border: 1px solid var(--color-azul); */
+    border-right: 1px solid var(--color-gris);
+    border-bottom: 1px solid var(--color-gris);
+    background: white;
+    font-size: 13px;
 }
 
-.dia-calendario:nth-child(7n) { 
-     border: none;
-} 
+.dia-calendario:nth-child(7n) {
+    border-right: none;
+}
 
 .dia-calendario.otro-mes {
-    color: var(--color-azul);
-    border: none;
+    background: #f5f5f5;
+    color: #aaaaaa;
 }
 
 .dia-calendario.hoy {
@@ -95,6 +116,7 @@
 .numero-dia {
     font-weight: 800;
 }
+
 
 /* PRÓXIMAS ACTIVIDADES */
 
