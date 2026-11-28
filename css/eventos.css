@@ -14,29 +14,7 @@
 /* CONTENEDOR DEL CALENDARIO */
 
 .calendario-contenedor {
-    border: 2px solid var(--color-negro);
     margin-bottom: 65px;
-}
-
-.calendario-cabecera {
-    background: var(--color-negro);
-    color: white;
-    padding: 22px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-}
-
-.calendario-cabecera h2 {
-    font-family: var(--fuente-titulos);
-    font-size: 20px;
-}
-
-.calendario-cabecera p {
-    font-size: 10px;
-    font-weight: 800;
-    color: #cccccc;
 }
 
 /* NAVEGACIÓN MENSUAL */
@@ -47,7 +25,6 @@
     justify-content: space-between;
     gap: 15px;
     padding: 22px;
-    border-bottom: 1px solid var(--color-gris);
 }
 
 .calendario-navegacion h3 {
@@ -81,7 +58,6 @@
 }
 
 .dia-semana {
-    background: #eeeeee;
     padding: 14px 5px;
     text-align: center;
     font-size: 11px;
